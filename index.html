@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* PARA ACTUALIZAR: cambiar la clase de cada <li> (ok | curso | pend | espera)
-   y la clase de cada etapa (ok | curso | pend). Actualizado: 16 dic 2026. */
+   y la clase de cada etapa (ok | curso | pend). Actualizado: 16 dic 2026, 20:00. */
 :root{
   --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#667085; --line:#d0d5dd;
   --ok:#12805c; --ok-bg:#e3f5ec; --cur:#b54708; --cur-bg:#fef0c7;
@@ -127,13 +127,14 @@ li b{font-weight:500}
   <ul>
     <li class="curso"><span><b>Canal de vídeo legal</b> en Portugal, a baja potencia · la cámara venía en el canal 132 y a potencia alta; ya emite en el canal 36 a potencia baja (15 dic). Falta la respuesta de ANACOM y del fabricante sobre su programa interno <span class="ref">D15</span></span></li>
     <li class="ok"><span><b>Receptor de vídeo</b> en el ordenador del local (mini PC con Linux y la antena de vídeo), probado sin cámara (22 nov) <span class="ref">B2 E1</span></span></li>
-    <li class="ok"><span><b>Cámara digital configurada</b> en la mesa (15 dic): canal 36, 720p a 120 imágenes por segundo y clave propia (nadie de fuera ve ni manda vídeo con nuestra clave) <span class="ref">B2 C11</span></span></li>
+    <li class="ok"><span><b>Cámara digital configurada</b> en la mesa (15 dic): canal 36, 720p a 120 imágenes por segundo y clave propia (nadie de fuera ve ni manda vídeo con nuestra clave). 16 dic: ajustada a 9 Mbit/s (con 10 se perdían más datos) y sin el texto que la cámara ponía encima de la imagen <span class="ref">B2 C11</span></span></li>
     <li class="pend"><span><b>Imagen de la cámara en el ordenador</b> (monitor): la imagen ya se vio en las gafas (etapa 4); falta verla en el ordenador del local <span class="ref">B2 E1</span></span></li>
     <li class="pend"><span><b>Primera medida del retraso de la imagen</b> (cámara apuntando a un cronómetro en pantalla, foto con el móvil): decide si seguimos con esta cámara <span class="ref">B2 E1</span></span></li>
-    <li class="curso"><span><b>Temperatura de la cámara</b> en la mesa (16 dic, a 18 °C): sin ventilador llega a 100 °C en 2 minutos y deja de emitir; con un ventilador de mesa se queda en 50-63 °C (15 dic). Conclusión: necesita aire. Hay un registro de temperatura preparado; falta la prueba con ventilador (meta: 70 °C o menos, estable)</span></li>
-    <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) <span class="ref">C6</span></span></li>
+    <li class="ok"><span><b>Temperatura de la cámara</b> en la mesa (16 dic, a 16-18 °C; meta: 70 °C o menos, estable): sin ventilador llega a 100 °C en 2 minutos y deja de emitir; con un ventilador de mesa lejos, 72 °C; con el ventilador cerca, <b>62-63 °C estable durante 15 minutos</b>. Conclusión: con aire cerca, aguanta. La temperatura se ve en vivo desde el panel técnico</span></li>
+    <li class="ok"><span><b>Reinicios de la cámara</b> en la mesa (16 dic): venían de la batería de pruebas descargada y de un cable flojo a la salida del regulador. Con batería buena y el cable firme, 0 reinicios en 15 minutos. En el auto ese cable irá bien sujeto</span></li>
+    <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) · comprados ventiladores de 25 mm (WINSINN) para probarlos el 19 dic frente al de mesa <span class="ref">C6</span></span></li>
     <li class="pend"><span><b>Cámara montada en el auto</b> y alimentada por él, sin cortes por el ruido del motor · decidido cómo alimentarla: la de 200 mW a 5 V desde el regulador del auto; la de 800 mW directa a una batería 3S, sin elevador (13-15 dic) <span class="ref">C12</span></span></li>
-    <li class="pend"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto; la batería definitiva se elige después de esta medida <span class="ref">A28</span></span></li>
+    <li class="curso"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto; la batería definitiva se elige después de esta medida · primera estimación (16 dic): la cámara y la electrónica gastan unos 4 W, un 4-5 % de una batería 2S de 2.000 mAh por tanda de 10 min; falta medirlo con vatímetro y con el auto andando <span class="ref">A28</span></span></li>
     <li class="curso"><span><b>Si se corta el vídeo</b>: el director recibe un aviso y ese auto se para; vuelve solo al recuperar la imagen (servidor, gafas y monitor programados y probados con el simulador; falta la prueba con la cámara) <span class="ref">C10</span></span></li>
   </ul>
   <div class="puerta"><strong>Prueba de paso:</strong> retraso de la imagen aceptable para seguir con esta cámara; con el auto andando, la imagen llega al monitor estable y sin cortes durante una tanda; la cámara no se calienta, y un corte de vídeo deja el auto seguro.</div>
@@ -147,7 +148,8 @@ li b{font-weight:500}
     <li class="ok"><span><b>Gafas (Meta Quest 3S)</b> mostrando la información de carrera con el simulador <span class="ref">B1</span></span></li>
     <li class="ok"><span><b>Antena de vídeo conectada a las gafas</b> y escuchando el canal, probada sin cámara (21 nov)</span></li>
     <li class="ok"><span><b>Antena y carga de las gafas a la vez</b>, con un adaptador USB-C (15 dic), e indicadores en las gafas de batería, servidor y antena (13 dic)</span></li>
-    <li class="curso"><span><b>Vídeo de la cámara del auto en las gafas</b>, con la información de carrera encima y legible · primera imagen de la cámara en las gafas, en la mesa, a unas 110 imágenes por segundo (15 dic); falta con el auto andando y la información de carrera encima</span></li>
+    <li class="curso"><span><b>Vídeo de la cámara del auto en las gafas</b>, con la información de carrera encima y legible · primera imagen de la cámara en las gafas, en la mesa, a unas 110 imágenes por segundo (15 dic); 16 dic: vídeo limpio a 9 Mbit/s, sin texto de la cámara encima. Pendiente: un pequeño halo a los lados de la imagen (sin diagnosticar) y probarlo con el auto andando y la información de carrera encima</span></li>
+    <li class="ok"><span><b>Gafas funcionando en todos los modos</b> del programa (16 dic)</span></li>
     <li class="pend"><span><b>Retraso de la imagen en cada pantalla</b>: monitor y gafas por separado (las gafas añaden el suyo) <span class="ref">E2</span></span></li>
     <li class="pend"><span><b>Una tanda con cada una</b>: comodidad, mareo, facilidad y qué prefiere el piloto; la prueba amplia con gente nueva es la de la etapa 5 <span class="ref">E6</span></span></li>
   </ul>
@@ -185,7 +187,7 @@ li b{font-weight:500}
   <div class="puerta"><strong>Prueba de paso:</strong> un auto con control, vídeo, información de carrera en pantalla (gafas o monitor), volante con fuerza y seguridad probados, y documentado. <b>Los 8 puestos del local se planifican después, en otra hoja de ruta.</b></div>
 </section>
 
-<p class="pie">Actualizado: 16 dic 2026. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
+<p class="pie">Actualizado: 16 dic 2026, 20:00. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (el plan de canales de vídeo para 8 cámaras, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
 </div>
 </body>
 </html>
