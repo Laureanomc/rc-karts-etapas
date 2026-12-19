@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* PARA ACTUALIZAR: cambiar la clase de cada <li> (ok | curso | pend | espera)
-   y la clase de cada etapa (ok | curso | pend). Actualizado: 19 dic 2026. */
+   y la clase de cada etapa (ok | curso | pend). Actualizado: 19 dic 2026, 19:30. */
 :root{
   --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#667085; --line:#d0d5dd;
   --ok:#12805c; --ok-bg:#e3f5ec; --cur:#b54708; --cur-bg:#fef0c7;
@@ -123,7 +123,7 @@ li b{font-weight:500}
 
 <section class="etapa curso">
   <div class="cab"><span class="num">ETAPA 3</span><h2>Cámara en el auto y vídeo en el ordenador</h2><span class="chip c-curso estado">En curso</span></div>
-  <p class="que">Montar la cámara en el auto y recibir su imagen en el ordenador, vista en un monitor, con el auto andando. Antes de invertir más, comprobar que esta cámara es lo bastante rápida. <b>15 dic: llegó la primera cámara</b> (EMAX Wyvern de 200 mW, sin ventilador); la de 800 mW (con carcasa y ventilador) sigue en camino. Las pruebas con la cámara en el auto están previstas para el 19-20 dic.</p>
+  <p class="que">Montar la cámara en el auto y recibir su imagen en el ordenador, vista en un monitor, con el auto andando. Antes de invertir más, comprobar que esta cámara es lo bastante rápida. <b>15 dic: llegó la primera cámara</b> (EMAX Wyvern de 200 mW, sin ventilador); la de 800 mW (con carcasa y ventilador) llegó después. <b>19 dic: la de 200 mW ya va montada en el auto.</b></p>
   <ul>
     <li class="curso"><span><b>Canal de vídeo legal</b> en Portugal, a baja potencia · la cámara venía en el canal 132 y a potencia alta; ya emite en el canal 36 a potencia baja (15 dic). Falta la respuesta de ANACOM y del fabricante sobre su programa interno <span class="ref">D15</span></span></li>
     <li class="ok"><span><b>Receptor de vídeo</b> en el ordenador del local (mini PC con Linux y la antena de vídeo), probado sin cámara (22 nov) <span class="ref">B2 E1</span></span></li>
@@ -132,8 +132,8 @@ li b{font-weight:500}
     <li class="ok"><span><b>Primera medida del retraso de la imagen</b> (pantalla que parpadea y vídeo a cámara lenta con el móvil): 18 dic, en las gafas ~65 ms con la de 800 mW y ~75 ms con la de 200 mW; en el monitor ~65 ms. Seguimos con esta cámara <span class="ref">B2 E1</span></span></li>
     <li class="ok"><span><b>Temperatura de la cámara</b> en la mesa: sin ventilador llega a 100 °C en 2 minutos y deja de emitir (16 dic). Con su ventilador pequeño, estable en 58-61 °C (18 dic; meta: 70 °C o menos). La cámara manda su temperatura por radio a las gafas y de ahí al panel, y corta sola el vídeo a 85 °C</span></li>
     <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) <span class="ref">C6</span></span></li>
-    <li class="pend"><span><b>Cámara montada en el auto</b> y alimentada por él, sin cortes por el ruido del motor · decidido cómo alimentarla: la de 200 mW a 5 V desde el regulador del auto; la de 800 mW directa a una batería 3S, sin elevador (13-15 dic) <span class="ref">C12</span></span></li>
-    <li class="pend"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto; la batería definitiva se elige después de esta medida <span class="ref">A28</span></span></li>
+    <li class="curso"><span><b>Cámara montada en el auto</b> y alimentada por él, sin cortes por el ruido del motor · 19 dic: la de 200 mW, montada y alimentada a 5 V desde el regulador del auto, emite sin reinicios y se queda en 55-58 °C con el auto parado (14 min). Se pierde ~1 % del vídeo en el auto (0,15 % en la mesa); en estudio (antenas y ruido eléctrico; no son wifis vecinas, el canal está libre). La de 800 mW no arranca desde el regulador (la tensión cae a 4,5 V): va directa a la batería. Falta con el auto andando <span class="ref">C12</span></span></li>
+    <li class="curso"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto · 19 dic: el auto pasa a batería 3S (hueco de 120 x 30 x 40 mm, pack de canto; candidata: Turnigy 3S 3300 Shorty); falta comprarla y medir <span class="ref">A28</span></span></li>
     <li class="curso"><span><b>Si se corta el vídeo</b>: el director recibe un aviso y ese auto se para; vuelve solo al recuperar la imagen (servidor, gafas y monitor programados y probados con el simulador; falta la prueba con la cámara) <span class="ref">C10</span></span></li>
   </ul>
   <div class="puerta"><strong>Prueba de paso:</strong> retraso de la imagen aceptable para seguir con esta cámara; con el auto andando, la imagen llega al monitor estable y sin cortes durante una tanda; la cámara no se calienta, y un corte de vídeo deja el auto seguro.</div>
@@ -173,7 +173,7 @@ li b{font-weight:500}
     <li class="ok"><span><b>Fuerza del volante</b> ajustable desde el panel <span class="ref">A16</span></span></li>
     <li class="ok"><span><b>Pasar todo al ordenador definitivo</b> del local (un mini PC con Linux: volante, force feedback y radio con el gateway XIAO funcionando, 20 nov) <span class="ref">A19</span></span></li>
     <li class="pend"><span><b>Extra · Volante más pesado cuanto más rápido</b> va el auto: programado y probado en el simulador; falta ajustarlo con el auto real <span class="ref">A17</span></span></li>
-    <li class="curso"><span><b>Extra · Sentir el auto en el volante</b>: un sensor en el auto transmite golpes, derrapes y baches <span class="ref">A9</span></span></li>
+    <li class="curso"><span><b>Extra · Sentir el auto en el volante</b>: un sensor en el auto transmite golpes, derrapes y baches · 19 dic: placa XIAO con el sensor de movimiento (Modulino) comprobada; auto y emisora con el programa al día <span class="ref">A9</span></span></li>
     <li class="pend"><span><b>Conexiones definitivas</b>: decidir si el auto se copia con cables sueltos y el regulador actual o con una placa propia que lo reúne todo (en pausa) <span class="ref">A29</span></span></li>
     <li class="pend"><span><b>Pruebas a fondo con el auto cerrado</b> (carrocería, cámara y conexiones definitivas; pasadas desde la 2b el 22 nov):</span></li>
     <li class="curso"><span><b>Velocidad segura y suave</b>: al 30 % de gas arranca suave sin tirones; al 45 % va muy bien, aunque sobra velocidad en un espacio cerrado (21 nov). Decidido el 16 dic: <b>una sola velocidad para todos</b>, sin niveles, empezando por el 40 % de gas, y un ajuste por auto para igualarlos · falta medirla en pista (19-20 dic) y decidir el piñón <span class="ref">A21 A22 D34</span></span></li>
@@ -185,7 +185,7 @@ li b{font-weight:500}
   <div class="puerta"><strong>Prueba de paso:</strong> un auto con control, vídeo, información de carrera en pantalla (gafas o monitor), volante con fuerza y seguridad probados, y documentado. <b>Los 8 puestos del local se planifican después, en otra hoja de ruta.</b></div>
 </section>
 
-<p class="pie">Actualizado: 19 dic 2026. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
+<p class="pie">Actualizado: 19 dic 2026, 19:30. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
 </div>
 </body>
 </html>
