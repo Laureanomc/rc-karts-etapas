@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* PARA ACTUALIZAR: cambiar la clase de cada <li> (ok | curso | pend | espera)
-   y la clase de cada etapa (ok | curso | pend). Actualizado: 16 dic 2026, 20:00. */
+   y la clase de cada etapa (ok | curso | pend). Actualizado: 19 dic 2026. */
 :root{
   --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#667085; --line:#d0d5dd;
   --ok:#12805c; --ok-bg:#e3f5ec; --cur:#b54708; --cur-bg:#fef0c7;
@@ -127,14 +127,13 @@ li b{font-weight:500}
   <ul>
     <li class="curso"><span><b>Canal de vídeo legal</b> en Portugal, a baja potencia · la cámara venía en el canal 132 y a potencia alta; ya emite en el canal 36 a potencia baja (15 dic). Falta la respuesta de ANACOM y del fabricante sobre su programa interno <span class="ref">D15</span></span></li>
     <li class="ok"><span><b>Receptor de vídeo</b> en el ordenador del local (mini PC con Linux y la antena de vídeo), probado sin cámara (22 nov) <span class="ref">B2 E1</span></span></li>
-    <li class="ok"><span><b>Cámara digital configurada</b> en la mesa (15 dic): canal 36, 720p a 120 imágenes por segundo y clave propia (nadie de fuera ve ni manda vídeo con nuestra clave). 16 dic: ajustada a 9 Mbit/s (con 10 se perdían más datos) y sin el texto que la cámara ponía encima de la imagen <span class="ref">B2 C11</span></span></li>
+    <li class="ok"><span><b>Cámara digital configurada</b> en la mesa (15 dic): canal 36, 720p a 120 imágenes por segundo y clave propia (nadie de fuera ve ni manda vídeo con nuestra clave) <span class="ref">B2 C11</span></span></li>
     <li class="pend"><span><b>Imagen de la cámara en el ordenador</b> (monitor): la imagen ya se vio en las gafas (etapa 4); falta verla en el ordenador del local <span class="ref">B2 E1</span></span></li>
-    <li class="pend"><span><b>Primera medida del retraso de la imagen</b> (cámara apuntando a un cronómetro en pantalla, foto con el móvil): decide si seguimos con esta cámara <span class="ref">B2 E1</span></span></li>
-    <li class="ok"><span><b>Temperatura de la cámara</b> en la mesa (16 dic, a 16-18 °C; meta: 70 °C o menos, estable): sin ventilador llega a 100 °C en 2 minutos y deja de emitir; con un ventilador de mesa lejos, 72 °C; con el ventilador cerca, <b>62-63 °C estable durante 15 minutos</b>. Conclusión: con aire cerca, aguanta. La temperatura se ve en vivo desde el panel técnico</span></li>
-    <li class="ok"><span><b>Reinicios de la cámara</b> en la mesa (16 dic): venían de la batería de pruebas descargada y de un cable flojo a la salida del regulador. Con batería buena y el cable firme, 0 reinicios en 15 minutos. En el auto ese cable irá bien sujeto</span></li>
-    <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) · comprados ventiladores de 25 mm (WINSINN) para probarlos el 19 dic frente al de mesa <span class="ref">C6</span></span></li>
+    <li class="ok"><span><b>Primera medida del retraso de la imagen</b> (pantalla que parpadea y vídeo a cámara lenta con el móvil): 18 dic, en las gafas ~65 ms con la de 800 mW y ~75 ms con la de 200 mW; en el monitor ~65 ms. Seguimos con esta cámara <span class="ref">B2 E1</span></span></li>
+    <li class="ok"><span><b>Temperatura de la cámara</b> en la mesa: sin ventilador llega a 100 °C en 2 minutos y deja de emitir (16 dic). Con su ventilador pequeño, estable en 58-61 °C (18 dic; meta: 70 °C o menos). La cámara manda su temperatura por radio a las gafas y de ahí al panel, y corta sola el vídeo a 85 °C</span></li>
+    <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) <span class="ref">C6</span></span></li>
     <li class="pend"><span><b>Cámara montada en el auto</b> y alimentada por él, sin cortes por el ruido del motor · decidido cómo alimentarla: la de 200 mW a 5 V desde el regulador del auto; la de 800 mW directa a una batería 3S, sin elevador (13-15 dic) <span class="ref">C12</span></span></li>
-    <li class="curso"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto; la batería definitiva se elige después de esta medida · primera estimación (16 dic): la cámara y la electrónica gastan unos 4 W, un 4-5 % de una batería 2S de 2.000 mAh por tanda de 10 min; falta medirlo con vatímetro y con el auto andando <span class="ref">A28</span></span></li>
+    <li class="pend"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto; la batería definitiva se elige después de esta medida <span class="ref">A28</span></span></li>
     <li class="curso"><span><b>Si se corta el vídeo</b>: el director recibe un aviso y ese auto se para; vuelve solo al recuperar la imagen (servidor, gafas y monitor programados y probados con el simulador; falta la prueba con la cámara) <span class="ref">C10</span></span></li>
   </ul>
   <div class="puerta"><strong>Prueba de paso:</strong> retraso de la imagen aceptable para seguir con esta cámara; con el auto andando, la imagen llega al monitor estable y sin cortes durante una tanda; la cámara no se calienta, y un corte de vídeo deja el auto seguro.</div>
@@ -144,23 +143,22 @@ li b{font-weight:500}
   <div class="cab"><span class="num">ETAPA 4</span><h2>Monitor y gafas, cara a cara</h2><span class="chip c-curso estado">En curso</span></div>
   <p class="que">El local puede empezar con monitores (más sencillo) o con gafas (más inmersivo). Como ya tenemos unas gafas, se prueban las dos cosas con el mismo auto y se decide con datos. Desde el 13 dic la prioridad son las gafas; el monitor se mide igual como plan B.</p>
   <ul>
-    <li class="curso"><span><b>Información de carrera sobre el vídeo en el monitor</b> (posición, vueltas, banderas), como ya existe en las gafas · programada dentro del receptor del monitor (23 nov) y compilada en el mini PC (26 nov); falta medir el retraso con la cámara <span class="ref">E3</span></span></li>
+    <li class="curso"><span><b>Información de carrera sobre el vídeo en el monitor</b> (posición, vueltas, banderas), como ya existe en las gafas · programada dentro del receptor del monitor (23 nov) y compilada en el mini PC (26 nov); 18 dic: también en el receptor Eachine, sin mini PC, vista en un monitor y igualada a las gafas; falta medir el retraso con la cámara <span class="ref">E3 E11</span></span></li>
     <li class="ok"><span><b>Gafas (Meta Quest 3S)</b> mostrando la información de carrera con el simulador <span class="ref">B1</span></span></li>
     <li class="ok"><span><b>Antena de vídeo conectada a las gafas</b> y escuchando el canal, probada sin cámara (21 nov)</span></li>
     <li class="ok"><span><b>Antena y carga de las gafas a la vez</b>, con un adaptador USB-C (15 dic), e indicadores en las gafas de batería, servidor y antena (13 dic)</span></li>
-    <li class="curso"><span><b>Vídeo de la cámara del auto en las gafas</b>, con la información de carrera encima y legible · primera imagen de la cámara en las gafas, en la mesa, a unas 110 imágenes por segundo (15 dic); 16 dic: vídeo limpio a 9 Mbit/s, sin texto de la cámara encima. Pendiente: un pequeño halo a los lados de la imagen (sin diagnosticar) y probarlo con el auto andando y la información de carrera encima</span></li>
-    <li class="ok"><span><b>Gafas funcionando en todos los modos</b> del programa (16 dic)</span></li>
-    <li class="pend"><span><b>Retraso de la imagen en cada pantalla</b>: monitor y gafas por separado (las gafas añaden el suyo) <span class="ref">E2</span></span></li>
+    <li class="curso"><span><b>Vídeo de la cámara del auto en las gafas</b>, con la información de carrera encima y legible · primera imagen de la cámara en las gafas, en la mesa, a unas 110 imágenes por segundo (15 dic); falta con el auto andando y la información de carrera encima</span></li>
+    <li class="curso"><span><b>Retraso de la imagen en cada pantalla</b>: monitor y gafas por separado · gafas: ~40 ms tras los ajustes del 19 dic, con la información de carrera encima (no añade retraso); monitor (receptor Eachine): ~65 ms el 18 dic, sin los ajustes nuevos; falta repetirlo <span class="ref">E2</span></span></li>
     <li class="pend"><span><b>Una tanda con cada una</b>: comodidad, mareo, facilidad y qué prefiere el piloto; la prueba amplia con gente nueva es la de la etapa 5 <span class="ref">E6</span></span></li>
   </ul>
   <div class="puerta"><strong>Prueba de paso:</strong> se puede conducir una tanda entera con el monitor y otra con las gafas, y queda decidido con qué se empieza en el local (monitor, gafas o las dos).</div>
 </section>
 
-<section class="etapa pend">
-  <div class="cab"><span class="num">ETAPA 5</span><h2>Retraso ajustado: una buena experiencia</h2><span class="chip c-pend estado">Pendiente</span></div>
+<section class="etapa curso">
+  <div class="cab"><span class="num">ETAPA 5</span><h2>Retraso ajustado: una buena experiencia</h2><span class="chip c-curso estado">En curso</span></div>
   <p class="que">Con la pantalla elegida, bajar los retrasos hasta que conducir sea natural, y probarlo con gente que nunca lo ha hecho.</p>
   <ul>
-    <li class="pend"><span><b>Ajustes para bajar el retraso de la imagen</b>: resolución, imágenes por segundo y calidad de la cámara, receptor y pantalla <span class="ref">B2</span></span></li>
+    <li class="curso"><span><b>Ajustes para bajar el retraso de la imagen</b>: resolución, imágenes por segundo y calidad de la cámara, receptor y pantalla · 19 dic, cámara de 200 mW en las gafas: de ~73 ms a <b>~40 ms</b> (modo de baja latencia de la cámara, −6 ms; radio más rápida, MCS 4, −28 ms: iba casi saturada). Falta: probar el alcance de la radio en la pista, aplicarlo a la de 800 mW y al monitor <span class="ref">B2</span></span></li>
     <li class="pend"><span><b>Retraso total medido y anotado</b>: desde que giras el volante hasta que lo ves en la pantalla (incluye la radio y lo que tarda el servo en moverse)</span></li>
     <li class="pend"><span><b>Prueba con gente nueva</b>: ¿se marean?, ¿les resulta fácil?, ¿quieren repetir? <span class="ref">E6</span></span></li>
   </ul>
@@ -187,7 +185,7 @@ li b{font-weight:500}
   <div class="puerta"><strong>Prueba de paso:</strong> un auto con control, vídeo, información de carrera en pantalla (gafas o monitor), volante con fuerza y seguridad probados, y documentado. <b>Los 8 puestos del local se planifican después, en otra hoja de ruta.</b></div>
 </section>
 
-<p class="pie">Actualizado: 16 dic 2026, 20:00. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (el plan de canales de vídeo para 8 cámaras, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
+<p class="pie">Actualizado: 19 dic 2026. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
 </div>
 </body>
 </html>
