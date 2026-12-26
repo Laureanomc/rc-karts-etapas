@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* PARA ACTUALIZAR: cambiar la clase de cada <li> (ok | curso | pend | espera)
-   y la clase de cada etapa (ok | curso | pend). Actualizado: 26 dic 2026, 12:40. */
+   y la clase de cada etapa (ok | curso | pend). Actualizado: 26 dic 2026, 20:00. */
 :root{
   --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#667085; --line:#d0d5dd;
   --ok:#12805c; --ok-bg:#e3f5ec; --cur:#b54708; --cur-bg:#fef0c7;
@@ -166,7 +166,7 @@ li b{font-weight:500}
   <div class="cab"><span class="num">ETAPA 5</span><h2>Retraso ajustado: una buena experiencia</h2><span class="chip c-curso estado">En curso</span></div>
   <p class="que">Con las gafas, bajar los retrasos hasta que conducir sea natural, y probarlo con gente que nunca lo ha hecho.</p>
   <ul>
-    <li class="curso"><span><b>Ajustes para bajar el retraso de la imagen</b>: resolución, imágenes por segundo y calidad de la cámara, receptor y pantalla · 19 dic, cámara de 200 mW en las gafas: de ~73 ms a <b>~40 ms</b> (modo de baja latencia de la cámara, −6 ms; radio más rápida, MCS 4, −28 ms: iba casi saturada). 800 mW con los mismos ajustes: <b>~32 ms</b>. Los bloques en la imagen venían del wifi de casa (canal 36): el router pasó al canal 100 y las pérdidas bajaron a 0 %. Calidad subida: 1472x816 a 120 imágenes por segundo, 18 Mbps en las dos: la 200 mW perdía paquetes a 18 con su firmware viejo; con un firmware a medida (19 dic) pierde 0,15 % y vuelve a ser la cámara del auto. El «halo» gris no era de la cámara: eran paneles del modo dron de la app, que no salen con la capa de carrera. 26 dic, con el auto andando: perfil <b>pista_26dic</b> (1472x816 a 120, MCS 5, calidad variable con tope de 18 Mbps y el perfil de imagen del fabricante): 0,006 % de pérdidas, el mejor de 6 ajustes probados de uno en uno; 1080p a 90 gustó más por amplitud pero daba bloques. Falta: probar el alcance en la pista del local con varios autos (el monitor, cuando se retome la 4B) <span class="ref">B2</span></span></li>
+    <li class="ok"><span><b>Ajustes para bajar el retraso de la imagen</b>: resolución, imágenes por segundo y calidad de la cámara, receptor y pantalla · 19 dic, cámara de 200 mW en las gafas: de ~73 ms a <b>~40 ms</b> (modo de baja latencia de la cámara, −6 ms; radio más rápida, MCS 4, −28 ms: iba casi saturada). 800 mW con los mismos ajustes: <b>~32 ms</b>. Los bloques en la imagen venían del wifi de casa (canal 36): el router pasó al canal 100 y las pérdidas bajaron a 0 %. Calidad subida: 1472x816 a 120 imágenes por segundo, 18 Mbps en las dos: la 200 mW perdía paquetes a 18 con su firmware viejo; con un firmware a medida (19 dic) pierde 0,15 % y vuelve a ser la cámara del auto. El «halo» gris no era de la cámara: eran paneles del modo dron de la app, que no salen con la capa de carrera. 26 dic, con el auto andando: perfil <b>pista_26dic</b> (1472x816 a 120, MCS 5, calidad variable con tope de 18 Mbps y el perfil de imagen del fabricante): 0,006 % de pérdidas, el mejor de 6 ajustes probados de uno en uno; 1080p a 90 gustó más por amplitud pero daba bloques. Resultado: ~34 ms en las gafas, por debajo de la meta de 50 ms: hecho (26 dic). El alcance en la pista del local con varios autos pasa a la etapa 6; el monitor, a la 4B <span class="ref">B2</span></span></li>
     <li class="pend"><span><b>Retraso total medido y anotado</b>: desde que giras el volante hasta que lo ves en la pantalla (incluye la radio y lo que tarda el servo en moverse)</span></li>
     <li class="pend"><span><b>Prueba con gente nueva</b>: ¿se marean?, ¿les resulta fácil?, ¿quieren repetir? <span class="ref">E6</span></span></li>
   </ul>
@@ -190,13 +190,13 @@ li b{font-weight:500}
     <li class="pend"><span><b>Comparar placas con antena externa</b> (Seeed XIAO, ya funcionando como auto 1 y como emisora del PC) contra las actuales, en el auto y en la emisora; antes de comprar las placas de los demás autos <span class="ref">A14</span></span></li>
     <li class="pend"><span><b>Soporte de la cámara</b> para el auto, impreso en 3D, que la mantenga fresca (con un ventilador pequeño y entrada y salida de aire) · pasado desde la etapa 3 (26 dic) <span class="ref">C6</span></span></li>
     <li class="curso"><span><b>Autonomía y temperatura con la cámara</b>: cuántas tandas aguanta la batería y que nada se caliente dentro del auto · 26 dic: seguimos con la batería de serie (2S); pasar a una 3S queda en pausa hasta que haga falta o aparezca una adecuada. Falta medir la autonomía con la cámara · pasado desde la etapa 3 (26 dic) <span class="ref">A28</span></span></li>
-    <li class="pend"><span><b>Cámara y vídeo con la carrocería, en el local</b>: repetir la vuelta automática y comprobar que el vídeo sigue limpio con la carrocería puesta y varios autos · pasado desde la etapa 3 (26 dic) <span class="ref">C12 C14</span></span></li>
+    <li class="pend"><span><b>Cámara y vídeo con la carrocería, en el local</b>: repetir la vuelta automática y comprobar que el vídeo sigue limpio y llega a toda la pista con la carrocería puesta y varios autos · pasado desde las etapas 3 y 5 (26 dic) <span class="ref">C12 C14</span></span></li>
     <li class="pend"><span><b>Ficha del auto definitivo</b>: piezas, conexiones y ajustes, para replicarlo</span></li>
   </ul>
   <div class="puerta"><strong>Prueba de paso:</strong> un auto con control, vídeo, información de carrera en pantalla (gafas o monitor), volante con fuerza y seguridad probados, y documentado. <b>Los 8 puestos del local se planifican después, en otra hoja de ruta.</b></div>
 </section>
 
-<p class="pie">Actualizado: 26 dic 2026, 12:40. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
+<p class="pie">Actualizado: 26 dic 2026, 20:00. Fuera de esta hoja de ruta: la seta de emergencia física del local y todo lo necesario para 8 autos a la vez (varios canales de vídeo, carreras reales). Los códigos A/B/C son los números de tarea del proyecto.</p>
 </div>
 </body>
 </html>
